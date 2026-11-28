@@ -2,7 +2,7 @@
 
 Aplikasi web terpusat untuk pelaporan (anonim & teridentifikasi), pelacakan status, manajemen tindak lanjut, dashboard monitoring, serta konten edukasi/berita/agenda — Politeknik Negeri Lampung.
 
-**Tim:** Devnis Arga Setiawan, Dina Aulia Nursabita, Nabila Ramadhani, Shofiyyah Nabila Putri, Yuda Aditya Putra
+**Tim:** Devnis Arga Setiawan, Nabila Ramadhani, Shofiyyah Nabila Putri, Yuda Aditya Putra
 
 ---
 
